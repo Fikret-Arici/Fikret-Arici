@@ -38,6 +38,27 @@ Developed image analysis features for scientific desktop applications using Open
 - **Data and product:** NumPy, Pandas, SQL, PostgreSQL, Supabase, React, React Native, TypeScript
 - **Evaluation:** precision, recall, F1, ROUGE, error analysis
 
+## Statistics
+
+<table>
+  <tr>
+    <th width="50%">Most Used Languages</th>
+    <th width="50%">GitHub Stats</th>
+  </tr>
+  <tr>
+    <td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fikret-Arici&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" alt="Most used languages on my public GitHub repositories" width="100%" /></td>
+    <td><img src="https://github-readme-stats.vercel.app/api?username=Fikret-Arici&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" alt="GitHub statistics for Fikret Arıcı" width="100%" /></td>
+  </tr>
+</table>
+
+### Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Fikret-Arici&amp;theme=github-dark-blue&amp;hide_border=true" alt="GitHub contribution streak for Fikret Arıcı" width="70%" />
+</p>
+
+<sub>These cards summarize public GitHub activity. Language percentages measure repository code, not proficiency.</sub>
+
 ## Contact
 
 I am interested in building practical AI systems across NLP and computer vision. Reach me on [LinkedIn](https://www.linkedin.com/in/fikret-arici-a9a08b256/) or by [email](mailto:fikretarici35@gmail.com).
